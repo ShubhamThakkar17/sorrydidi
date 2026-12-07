@@ -70,18 +70,18 @@ vercel --prod
 
 You get a URL like `https://didi-sorry.vercel.app`. Send her the **production** URL. Preview URLs (the long ones with random letters) may ask for a Vercel login.
 
-### Use a subdomain such as `didi.shubham.social`
+### Use the subdomain `sorrydidi.shubham.social`
 
-1. Add the domain to the project, either in the Vercel dashboard (Project → Settings → Domains → Add → `didi.shubham.social`) or with the CLI (use the project name Vercel showed on the first deploy):
+1. Add the domain to the project, either in the Vercel dashboard (Project → Settings → Domains → Add → `sorrydidi.shubham.social`) or with the CLI (use the project name Vercel showed on the first deploy):
 
    ```bash
-   vercel domains add didi.shubham.social didi-sorry
+   vercel domains add sorrydidi.shubham.social didi-sorry
    ```
 2. Go to wherever `shubham.social`'s DNS is managed (your registrar or Cloudflare) and add:
 
    | Type | Name | Value |
    |---|---|---|
-   | CNAME | `didi` | `cname.vercel-dns.com` |
+   | CNAME | `sorrydidi` | `cname.vercel-dns.com` |
 
    (If Cloudflare: set the record to **DNS only**, the grey cloud.) If the domain's nameservers already point to Vercel, this step happens automatically.
 3. Wait until the domain shows as valid in Vercel (usually a few minutes; HTTPS is automatic). Then redeploy so the link preview image uses the new domain:
@@ -96,7 +96,7 @@ The WhatsApp preview image (`og:image`) needs an absolute URL. The build fills i
 vercel env add SITE_URL production
 ```
 
-(enter `https://didi.shubham.social`).
+(enter `https://sorrydidi.shubham.social`).
 
 WhatsApp caches link previews. If you shared the link before the image was right, test with a slightly different URL (e.g. add `?v=2`).
 
