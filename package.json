@@ -1,0 +1,19 @@
+{
+  "name": "didi-sorry",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "og": "node scripts/make-og.cjs"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

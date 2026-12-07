@@ -1,0 +1,49 @@
+{
+  "sisterName": "Didi",
+  "verse": "Tu jo naraz ho, toh ghar bhi chup sa lagta hai,\nTeri ek daant mein bhi mujhe pyaar dikhta hai.\nGalti meri, gussa tera, dono hi sahi hain,\nPar baatein band ho jaayein, yeh saza badi hai.\nEk baar muskura de na…\nBas itna kar de 🥺",
+  "noLines": [
+    "Didi please 🥺",
+    "Haath jod raha hu na 🙏",
+    "Kaan bhi pakad liye, ab? 👂",
+    "Itna bhi kya gussa 😭",
+    "Main peeche peeche aa raha hu 🏃",
+    "Uthak-baithak bhi kar raha hu, dekho 😩",
+    "Last chance No ka… ek baar aur soch lo 🥹",
+    "Ab No bacha hi nahi 😌 chalo padho"
+  ],
+  "lock": {
+    "title": "Pehle ek chhota sa sawaal 🔐",
+    "hint": "Tera birthday (DDMM) + mera birthday (DDMM)… saare digits jod do 🔢",
+    "answer": "21",
+    "wrong4008": "Arre itna bada nahi 😅 dates nahi, digits jodo!",
+    "wrong12": "Ulta kar diya 😂 seedha wala batao",
+    "wrongGeneric": ["Hmm, nahi 🙈 phir se try karo", "Close… shayad 😬", "Calculator nikaal lo Didi 🧮"],
+    "extraHint": "Psst… 2+3+0+7 + 1+7+0+1 😉"
+  },
+  "unlock": "Dekha, 21 nikala na? 🥹\nAb ulta karo… 12.\nEk Do! ☝️✌️\nToh meri ek-do galtiyan bhool jao please 🙏",
+  "letter": "Didi,\n\nI know me chutiya hu, fuckups kar deta hu, aur pichle vale se aage vala aur bada hota hai.\nBut agar tu ruth gyi to me kese rahunga?\nTu mera sab kuch haina, maaf karde please.\n\nAnd haa, mujhe choti choti chize bhi, common sense vali chize bhi sikhani padti hai, nahi hai mujhme buddhi.\n\nPlease maaf kardo, aur harr galti pe daanto, maro, sikhao, par mujhse baatein band na karo, mujhse rutho mat.\n\nI am so so so sorry 🥺\n\n- Tera Chhotu",
+  "stillAngryLines": [
+    "Theek hai… main yahin baitha hu jab tak maaf nahi karti 🌧️",
+    "Gussa bhi tera pyaara hai, par please ab bas 🥺",
+    "Ek aur sorry: SORRY 🙏"
+  ],
+  "forgiven": "Yayyy! 🤗❤️\nThank you Didi. Promise, agli baar dhyaan rakhunga.\n(Aur agar nahi rakha, toh daant dena 😅)",
+  "whatsappNumber": "91XXXXXXXXXX",
+  "whatsappPrefill": "Chal maaf kiya, par agli baar dekh lena 😤❤️",
+  "ui": {
+    "openTitle": "{sisterName}, ek minute? 🥺",
+    "openHint": "(tap karo)",
+    "next": "Aage 👉",
+    "skip": "skip ⏩",
+    "question": "{sisterName}, mera sorry padhogi?",
+    "readBtn": "💌 Read Apology",
+    "noBtn": "No 😤",
+    "unlockBtn": "Kholo 🔓",
+    "openLetterBtn": "Letter kholo 💌",
+    "afterLetterBtn": "Aage 🥺",
+    "finalQuestion": "Toh… maaf kiya? 🥺",
+    "yesBtn": "Haan, maaf kiya 🤗",
+    "angryBtn": "Abhi bhi gussa hu 😤",
+    "whatsappBtn": "WhatsApp pe bata do 💬"
+  }
+}
